@@ -1,0 +1,4 @@
+Internal verification notes 17e9
+Date: 2026-11-26
+Build check: OK
+Feedback welcome through repository issues.
